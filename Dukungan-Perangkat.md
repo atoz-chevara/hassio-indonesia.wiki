@@ -1,0 +1,1 @@
+Daftar perangkat yang didukung oleh Home Assistant.
