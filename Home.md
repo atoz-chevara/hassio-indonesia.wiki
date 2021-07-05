@@ -1,1 +1,5 @@
-Welcome to the hassio-indonesia wiki!
+# Welcome to the hassio-indonesia wiki!
+
+[[toc]]
+
+## Pendahuluan
